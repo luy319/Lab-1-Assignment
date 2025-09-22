@@ -100,6 +100,6 @@ public class PlayerSelection {
                 break;
             default:
                 System.out.println("Other position");
-        }
+        }s
     }
 }
